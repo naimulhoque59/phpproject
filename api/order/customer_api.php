@@ -22,27 +22,30 @@ class CustomerApi{
 	function save($data,$file=[]){
 		$customer=new Customer();
 		$customer->name=$data["name"];
-		$customer->mobile=$data["mobile"];
+		$customer->full_name=isset($data["full_name"]) ? $data["full_name"] : $data["name"];
 		$customer->email=$data["email"];
-		$customer->address=$data["address"];
-		$customer->photo=upload($file["photo"], "../img",$data["name"]);
+		$customer->phone=isset($data["phone"]) ? $data["phone"] : (isset($data["mobile"]) ? $data["mobile"] : "");
+		$customer->address=isset($data["address"]) ? $data["address"] : "";
+		$customer->company_name=isset($data["company_name"]) ? $data["company_name"] : "";
+		$customer->city=isset($data["city"]) ? $data["city"] : "";
+		$customer->country=isset($data["country"]) ? $data["country"] : "";
+		$customer->inactive=isset($data["inactive"]) ? $data["inactive"] : 0;
 
-		$customer->save();
+		$customer->create();
 		echo json_encode(["success" => "yes"]);
 	}
 	function update($data,$file=[]){
 		$customer=new Customer();
 		$customer->id=$data["id"];
 		$customer->name=$data["name"];
-		// $customer->mobile=$data["mobile"];
+		$customer->full_name=isset($data["full_name"]) ? $data["full_name"] : $data["name"];
 		$customer->email=$data["email"];
-		// $customer->updated_at=$now;
-		// $customer->address=$data["address"];
-		// if(isset($file["photo"]["name"])){
-		// 	$customer->photo=upload($file["photo"], "../img",$data["name"]);
-		// }else{
-		// 	$customer->photo=Customer::find($data["id"])->photo;
-		// }
+		$customer->phone=isset($data["phone"]) ? $data["phone"] : (isset($data["mobile"]) ? $data["mobile"] : "");
+		$customer->address=isset($data["address"]) ? $data["address"] : "";
+		$customer->company_name=isset($data["company_name"]) ? $data["company_name"] : "";
+		$customer->city=isset($data["city"]) ? $data["city"] : "";
+		$customer->country=isset($data["country"]) ? $data["country"] : "";
+		$customer->inactive=isset($data["inactive"]) ? $data["inactive"] : 0;
 
 		$customer->update();
 		echo json_encode(["success" => "yes"]);

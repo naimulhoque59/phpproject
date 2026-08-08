@@ -1,7 +1,7 @@
 <?php
-date_default_timezone_set("Asia/Dhaka");
-$now = date("Y-m-d H:i:s");
- $base_url = "https://ns.naimulhoque.xyz";
+// date_default_timezone_set("Asia/Dhaka");
+// $now = date("Y-m-d H:i:s");
+//  $base_url = "https://ns.naimulhoque.xyz";
 
 // Company / sender details shown on the printable invoice header.
 // Edit these to match your business - used in views/pages/invoice/show.php
@@ -16,7 +16,7 @@ define("SENDER_NAME", "Naimul Houque");
 define("SENDER_ADDRESS_LINE1", "HOUSE-552, ROAD-07, AVENUE-06");
 define("SENDER_ADDRESS_LINE2", "MIRPUR DOHS, DHAKA 1216.");
 define("SENDER_PHONE", "+880 1323-175778");
-//$protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] != 'off') ? 'https' : 'http';
-// $base_url = $protocol . '://' . $_SERVER['HTTP_HOST'].
-//   dirname($_SERVER['SCRIPT_NAME']) . '';
+$protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] != 'off') ? 'https' : 'http';
+$base_url = $protocol . '://' . $_SERVER['HTTP_HOST'].
+  dirname($_SERVER['SCRIPT_NAME']) . '';
 

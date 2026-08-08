@@ -47,6 +47,11 @@ class Customer{
 
       global $db;
 
+      // inactive is a tinyint; coerce blanks to 0 so an empty/unset value
+      // never becomes the string '' (which MySQL rejects as an
+      // "Incorrect integer value" for an int column).
+      $inactive_val = ($this->inactive === null || $this->inactive === '') ? 0 : (int) $this->inactive;
+
       $stmt = $db->query("insert into customers
       (
          name,
@@ -70,7 +75,7 @@ class Customer{
          '$this->company_name',
          '$this->city',
          '$this->country',
-         '$this->inactive'
+         $inactive_val
       )");
 
       return $db->insert_id;
@@ -79,6 +84,8 @@ class Customer{
    public function update(){
 
       global $db;
+
+      $inactive_val = ($this->inactive === null || $this->inactive === '') ? 0 : (int) $this->inactive;
 
       $stmt = $db->query("update customers set
 
@@ -90,7 +97,7 @@ class Customer{
          company_name = '$this->company_name',
          city = '$this->city',
          country = '$this->country',
-         inactive = '$this->inactive'
+         inactive = $inactive_val
 
          where id = $this->id
       ");
@@ -123,6 +130,28 @@ class Customer{
       $stmt = $db->query("delete from customers where id=$id");
 
       return $stmt;
+   }
+
+   public static function pagination($page, $perpage){
+
+      global $db;
+
+      $page = max(1, (int) $page);
+      $perpage = max(1, (int) $perpage);
+      $offset = ($page - 1) * $perpage;
+
+      $stmt = $db->query("select * from customers limit $offset, $perpage");
+
+      return array_map(fn($d)=>(object)$d, $stmt->fetch_all(MYSQLI_ASSOC));
+   }
+
+   public static function count(){
+
+      global $db;
+
+      $stmt = $db->query("select count(*) as total from customers");
+
+      return (int) $stmt->fetch_object()->total;
    }
 
 }

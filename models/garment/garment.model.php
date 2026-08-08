@@ -52,6 +52,13 @@ class Garment{
 
       global $db;
 
+      // rating is a nullable decimal column; an empty submission must
+      // become SQL NULL, not the empty string '' (which MySQL rejects
+      // as an "Incorrect decimal value").
+      $rating_sql = ($this->rating === null || $this->rating === '')
+         ? 'NULL'
+         : "'" . $db->real_escape_string($this->rating) . "'";
+
       $stmt = $db->query("insert into garments_factories
       (
          factory_name,
@@ -78,7 +85,7 @@ class Garment{
          '$this->country',
          '$this->specialization',
          '$this->capacity_units',
-         '$this->rating',
+         $rating_sql,
          '$this->status'
       )");
 
@@ -88,6 +95,10 @@ class Garment{
    public function update(){
 
       global $db;
+
+      $rating_sql = ($this->rating === null || $this->rating === '')
+         ? 'NULL'
+         : "'" . $db->real_escape_string($this->rating) . "'";
 
       $stmt = $db->query("update garments_factories set
 
@@ -100,7 +111,7 @@ class Garment{
          country = '$this->country',
          specialization = '$this->specialization',
          capacity_units = '$this->capacity_units',
-         rating = '$this->rating',
+         rating = $rating_sql,
          status = '$this->status'
 
          where id = $this->id

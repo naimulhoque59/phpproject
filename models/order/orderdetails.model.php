@@ -50,6 +50,15 @@ class OrderDetail
 
         global $db;
 
+        // variant_id is an optional (nullable) integer column. When no
+        // variant is chosen the controller sets it to PHP NULL, but
+        // wrapping it in quotes below would send SQL the string '' instead
+        // of NULL, which MySQL rejects for an integer column. Build the
+        // value separately so NULL stays unquoted.
+        $variant_id_sql = ($this->variant_id === null || $this->variant_id === '')
+            ? 'NULL'
+            : "'" . $db->real_escape_string($this->variant_id) . "'";
+
         $sql = "
         INSERT INTO orders_details
         (
@@ -66,16 +75,16 @@ class OrderDetail
         )
         VALUES
         (
-            '$this->orders_id',
-            '$this->product_id',
-            '$this->variant_id',
-            '$this->quantity',
-            '$this->product_price',
-            '$this->line_total',
-            '$this->client_specifications',
-            '$this->design_file_path',
-            '$this->vat',
-            '$this->discount'
+            '" . $db->real_escape_string($this->orders_id) . "',
+            '" . $db->real_escape_string($this->product_id) . "',
+            $variant_id_sql,
+            '" . $db->real_escape_string($this->quantity) . "',
+            '" . $db->real_escape_string($this->product_price) . "',
+            '" . $db->real_escape_string($this->line_total) . "',
+            '" . $db->real_escape_string($this->client_specifications) . "',
+            '" . $db->real_escape_string($this->design_file_path) . "',
+            '" . $db->real_escape_string($this->vat) . "',
+            '" . $db->real_escape_string($this->discount) . "'
         )";
 
         return $db->query($sql);

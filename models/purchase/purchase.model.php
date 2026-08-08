@@ -49,6 +49,14 @@ class Purchase{
 
       global $db;
 
+      // delivery_date is NOT NULL in the DB. The form's "required"
+      // attribute can be bypassed (JS disabled, direct POST, etc.), so
+      // fall back to buying_date if it arrives empty, rather than letting
+      // the insert fail with an "Incorrect date value" fatal error.
+      $delivery_date = ($this->delivery_date === null || $this->delivery_date === '')
+         ? $this->buying_date
+         : $this->delivery_date;
+
       $stmt = $db->query("insert into purchase
       (
          vendor_id,
@@ -66,7 +74,7 @@ class Purchase{
       (
          '$this->vendor_id',
          '$this->buying_date',
-         '$this->delivery_date',
+         '$delivery_date',
          '$this->delivery_address',
          '$this->status_id',
          '$this->discount',
@@ -82,11 +90,15 @@ class Purchase{
 
       global $db;
 
+      $delivery_date = ($this->delivery_date === null || $this->delivery_date === '')
+         ? $this->buying_date
+         : $this->delivery_date;
+
       $stmt = $db->query("update purchase set
 
          vendor_id = '$this->vendor_id',
          buying_date = '$this->buying_date',
-         delivery_date = '$this->delivery_date',
+         delivery_date = '$delivery_date',
          delivery_address = '$this->delivery_address',
          status_id = '$this->status_id',
          discount = '$this->discount',

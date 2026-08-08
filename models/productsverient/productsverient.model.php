@@ -38,25 +38,34 @@ class ProductsVerient{
 
       global $db;
 
-      $stmt = $db->query("insert into product_variants
-      (
-         product_id,
-         size,
-         color,
-         sku,
-         additional_price,
-         is_available
-      )
+      try {
+         $stmt = $db->query("insert into product_variants
+         (
+            product_id,
+            size,
+            color,
+            sku,
+            additional_price,
+            is_available
+         )
 
-      values
-      (
-         '$this->product_id',
-         '$this->size',
-         '$this->color',
-         '$this->sku',
-         '$this->additional_price',
-         '$this->is_available'
-      )");
+         values
+         (
+            '$this->product_id',
+            '$this->size',
+            '$this->color',
+            '$this->sku',
+            '$this->additional_price',
+            '$this->is_available'
+         )");
+      } catch (mysqli_sql_exception $e) {
+         if ($e->getCode() == 1062) {
+            // Duplicate SKU: show a friendly message instead of a fatal error.
+            echo "<script>alert('This SKU already exists. Please use a different SKU.'); window.history.back();</script>";
+            exit;
+         }
+         throw $e;
+      }
 
       return $db->insert_id;
    }

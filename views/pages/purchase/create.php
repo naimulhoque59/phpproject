@@ -29,7 +29,7 @@
 
             <div class="mb-3">
                 <label for="delivery_date" class="form-label">Delivery Date</label>
-                <input type="date" name="delivery_date" class="form-control" id="delivery_date">
+                <input type="date" name="delivery_date" class="form-control" id="delivery_date" required>
             </div>
 
             <div class="mb-3">

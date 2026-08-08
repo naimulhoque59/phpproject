@@ -45,7 +45,8 @@
                     type="date"
                     name="delivery_date"
                     class="form-control"
-                    id="delivery_date">
+                    id="delivery_date"
+                    required>
             </div>
 
             <div class="mb-3">
