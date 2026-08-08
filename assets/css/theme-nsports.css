@@ -1,0 +1,71 @@
+/* =======================================================
+   NS SPORTS INTERNATIONAL — Admin Theme Override
+   ======================================================= */
+:root{
+  --ca-primary: #0b3d91;      /* NS navy blue */
+  --ca-primary-dark: #082a66;
+  --ca-secondary: #e63946;    /* NS sport red accent */
+  --ca-success: #2a9d8f;
+  --ca-warning: #f4a300;
+  --ca-danger: #e63946;
+  --ca-info: #1d8cb3;
+
+  --ca-sidebar-bg: #0b1f3a;   /* deep navy sidebar */
+  --ca-topbar-bg: #ffffff;
+}
+
+/* Brand logo */
+.menu-sidebar .logo{
+  background: linear-gradient(135deg, #0b3d91 0%, #082a66 100%);
+}
+.menu-sidebar .logo-link{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.menu-sidebar .logo-mark{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  border-radius:8px;
+  background:#e63946;
+  color:#fff;
+  font-weight:700;
+  font-size:16px;
+}
+.menu-sidebar .logo-text{
+  color:#fff;
+  font-weight:700;
+  letter-spacing:.5px;
+}
+
+/* Sidebar */
+.menu-sidebar{
+  background: var(--ca-sidebar-bg) !important;
+}
+.navbar-sidebar .navbar__list > li > a{
+  color:#c9d6e8;
+}
+.navbar-sidebar .navbar__list > li > a:hover,
+.navbar-sidebar .navbar__list > li.active > a,
+.navbar-sidebar .navbar__list > li > a.open{
+  color:#fff;
+  background: rgba(230,57,70,0.15);
+  border-left:3px solid #e63946;
+}
+.navbar-sidebar .navbar__sub-list a{
+  color:#9fb1cc;
+}
+.navbar-sidebar .navbar__sub-list a:hover,
+.navbar-sidebar .navbar__sub-list li.active a{
+  color:#ffffff;
+}
+
+/* Top bar accent */
+.header-desktop{
+  border-bottom: 3px solid var(--ca-primary);
+}
+
+/* Buttons / primary accents follow --ca-primary automatically via theme.css */

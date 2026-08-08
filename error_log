@@ -1,0 +1,334 @@
+[20-Jul-2026 09:21:58 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'naimulho_ns_sports_international.company' doesn't exist in /home/naimulho/public_html/models/company/company.model.php:62
+Stack trace:
+#0 /home/naimulho/public_html/models/company/company.model.php(62): mysqli->query('select * from c...')
+#1 /home/naimulho/public_html/controllers/company/CompanyController.php(10): Company::all()
+#2 /home/naimulho/public_html/route.php(80): CompanyController->index('', Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/company/company.model.php on line 62
+[20-Jul-2026 09:36:03 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'naimulho_ns_sports_international.company' doesn't exist in /home/naimulho/public_html/models/company/company.model.php:62
+Stack trace:
+#0 /home/naimulho/public_html/models/company/company.model.php(62): mysqli->query('select * from c...')
+#1 /home/naimulho/public_html/controllers/company/CompanyController.php(10): Company::all()
+#2 /home/naimulho/public_html/route.php(80): CompanyController->index('', Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/company/company.model.php on line 62
+[20-Jul-2026 09:49:09 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 10:07:33 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 10:20:28 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 10:20:33 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 10:20:33 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 10:20:34 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 10:20:34 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 10:20:34 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 11:14:52 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 11:14:58 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 11:15:02 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[20-Jul-2026 11:49:59 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect decimal value: '' for column `naimulho_ns_sports_international`.`garments_factories`.`rating` at row 1 in /home/naimulho/public_html/models/garment/garment.model.php:55
+Stack trace:
+#0 /home/naimulho/public_html/models/garment/garment.model.php(55): mysqli->query('insert into gar...')
+#1 /home/naimulho/public_html/controllers/garment/garmentController.php(36): Garment->create()
+#2 /home/naimulho/public_html/route.php(73): GarmentController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/garment/garment.model.php on line 55
+[22-Jul-2026 09:53:31 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[22-Jul-2026 10:31:17 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[22-Jul-2026 11:30:51 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'naimulhoquenahid78@gmail.com' for key 'email' in /home/naimulho/public_html/models/customer/customer.model.php:50
+Stack trace:
+#0 /home/naimulho/public_html/models/customer/customer.model.php(50): mysqli->query('insert into cus...')
+#1 /home/naimulho/public_html/controllers/customer/customerController.php(34): Customer->create()
+#2 /home/naimulho/public_html/route.php(73): CustomerController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/customer/customer.model.php on line 50
+[22-Jul-2026 11:31:30 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'naimulhoquenahid78@gmail.com' for key 'email' in /home/naimulho/public_html/models/customer/customer.model.php:50
+Stack trace:
+#0 /home/naimulho/public_html/models/customer/customer.model.php(50): mysqli->query('insert into cus...')
+#1 /home/naimulho/public_html/controllers/customer/customerController.php(34): Customer->create()
+#2 /home/naimulho/public_html/route.php(73): CustomerController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/customer/customer.model.php on line 50
+[22-Jul-2026 11:33:48 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[23-Jul-2026 12:04:11 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'naimulhoquenahid78@gmail.com' for key 'email' in /home/naimulho/public_html/models/customer/customer.model.php:50
+Stack trace:
+#0 /home/naimulho/public_html/models/customer/customer.model.php(50): mysqli->query('insert into cus...')
+#1 /home/naimulho/public_html/controllers/customer/customerController.php(34): Customer->create()
+#2 /home/naimulho/public_html/route.php(73): CustomerController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/customer/customer.model.php on line 50
+[24-Jul-2026 09:04:36 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[24-Jul-2026 09:04:38 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[24-Jul-2026 09:04:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[24-Jul-2026 09:04:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[24-Jul-2026 10:35:39 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[27-Jul-2026 09:06:36 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect date value: '11011-11-11' for column `naimulho_ns_sports_international`.`purchase`.`delivery_date` at row 1 in /home/naimulho/public_html/models/purchase/purchase.model.php:52
+Stack trace:
+#0 /home/naimulho/public_html/models/purchase/purchase.model.php(52): mysqli->query('insert into pur...')
+#1 /home/naimulho/public_html/controllers/purchase/purchaseController.php(43): Purchase->create()
+#2 /home/naimulho/public_html/route.php(73): PurchaseController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/purchase/purchase.model.php on line 52
+[27-Jul-2026 09:06:58 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[28-Jul-2026 12:51:44 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect date value: '23423-04-23' for column `naimulho_ns_sports_international`.`purchase`.`delivery_date` at row 1 in /home/naimulho/public_html/models/purchase/purchase.model.php:52
+Stack trace:
+#0 /home/naimulho/public_html/models/purchase/purchase.model.php(52): mysqli->query('insert into pur...')
+#1 /home/naimulho/public_html/controllers/purchase/purchaseController.php(43): Purchase->create()
+#2 /home/naimulho/public_html/route.php(73): PurchaseController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/purchase/purchase.model.php on line 52
+[28-Jul-2026 20:20:14 Asia/Dhaka] PHP Warning:  include_once(views/pages//ProductsVerient/create.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 20:20:14 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//ProductsVerient/create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 20:20:53 Asia/Dhaka] PHP Warning:  include_once(views/pages//ProductsVerient/create.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 20:20:53 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//ProductsVerient/create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 20:24:56 Asia/Dhaka] PHP Warning:  include_once(views/pages//ProductsVerient/create.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 20:24:56 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//ProductsVerient/create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 20:37:26 Asia/Dhaka] PHP Warning:  include_once(views/pages//ProductsVerient/create.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 20:37:26 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//ProductsVerient/create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 20:37:41 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[28-Jul-2026 20:38:57 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[28-Jul-2026 22:33:30 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[28-Jul-2026 22:33:35 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[28-Jul-2026 22:33:35 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[28-Jul-2026 22:33:47 Asia/Dhaka] PHP Warning:  include_once(views/pages//ProductsVerient/create.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 22:33:47 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//ProductsVerient/create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 22:33:55 Asia/Dhaka] PHP Warning:  include_once(views/pages//ProductsVerient/create.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[28-Jul-2026 22:33:55 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//ProductsVerient/create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 10:16:12 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 10:16:38 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 10:17:50 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 10:19:57 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 10:20:02 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 10:37:31 Asia/Dhaka] PHP Warning:  include_once(views/pages//ProductsVerient/create.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 10:37:31 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//ProductsVerient/create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 12:22:39 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 12:24:54 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 12:26:35 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 12:32:11 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 12:32:17 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 12:32:38 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 12:34:15 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 12:34:23 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 21:40:07 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 21:40:07 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 21:40:08 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 21:40:09 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 21:40:09 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 21:40:09 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 21:40:10 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 21:40:10 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 22:33:09 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 22:42:52 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/header.php on line 10
+[29-Jul-2026 23:04:07 Asia/Dhaka] PHP Warning:  include_once(views/pages//ProductsVerient/create.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:04:07 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//ProductsVerient/create.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:17 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:17 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:19 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:19 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:19 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:19 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:20 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:20 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:20 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:20 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:20 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:20 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:33 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:17:33 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:41 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:41 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:42 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:42 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:42 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:42 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:42 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:42 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:48 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:48 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:54 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:18:54 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:49 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:49 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:49 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:49 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:49 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:49 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:50 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:50 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:56 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:20:56 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:21:27 Asia/Dhaka] PHP Warning:  include_once(views/pages//productsverient/index.php): Failed to open stream: No such file or directory in /home/naimulho/public_html/route.php on line 367
+[29-Jul-2026 23:21:27 Asia/Dhaka] PHP Warning:  include_once(): Failed opening 'views/pages//productsverient/index.php' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/naimulho/public_html/route.php on line 367
+[30-Jul-2026 09:22:02 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '22-4445-5558' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:22:06 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '22-4445-5558' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:22:14 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '22-4445-5558' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:22:39 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-L-Red' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:24:14 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-L-Red' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:24:28 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-L-Red' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:26:19 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-L-Red' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:27:55 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-XL-WOODEN' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:32:40 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '22-4445-5558' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:34:45 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'naimulho_ns_sports_international.company' doesn't exist in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php:62
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php(62): mysqli->query('select * from c...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/company/CompanyController.php(10): Company::all()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(80): CompanyController->index('', Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php on line 62
+[30-Jul-2026 09:36:40 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '22-4445-5558' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:37:41 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry '22-4445-5558' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:40:11 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-XL-WOODEN' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:40:57 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-XL-WOODEN' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:42:00 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-XL-WOODEN' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 09:42:16 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Duplicate entry 'C-XL-WOODEN' for key 'sku' in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php:41
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php(41): mysqli->query('insert into pro...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/productsverient/productsverientController.php(33): ProductsVerient->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): ProductsVerientController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/productsverient/productsverient.model.php on line 41
+[30-Jul-2026 10:19:31 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'naimulho_ns_sports_international.company' doesn't exist in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php:62
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php(62): mysqli->query('select * from c...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/company/CompanyController.php(10): Company::all()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(80): CompanyController->index('', Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php on line 62
+[30-Jul-2026 10:19:45 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'naimulho_ns_sports_international.company' doesn't exist in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php:62
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php(62): mysqli->query('select * from c...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/company/CompanyController.php(10): Company::all()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(80): CompanyController->index('', Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php on line 62
+[30-Jul-2026 10:41:50 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'naimulho_ns_sports_international.company' doesn't exist in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php:62
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php(62): mysqli->query('select * from c...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/company/CompanyController.php(10): Company::all()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(80): CompanyController->index('', Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php on line 62
+[30-Jul-2026 11:34:27 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/header.php on line 10
+[30-Jul-2026 11:35:17 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'naimulho_ns_sports_international.company' doesn't exist in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php:62
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php(62): mysqli->query('select * from c...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/company/CompanyController.php(10): Company::all()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(80): CompanyController->index('', Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php on line 62
+[30-Jul-2026 11:44:48 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/header.php on line 10
+[30-Jul-2026 11:44:48 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/header.php on line 10
+[30-Jul-2026 11:44:52 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/header.php on line 10
+[30-Jul-2026 11:44:52 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/header.php on line 10
+[30-Jul-2026 11:44:53 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/header.php on line 10
+[30-Jul-2026 11:44:53 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/header.php on line 10
+[30-Jul-2026 12:06:42 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect integer value: '' for column `naimulho_ns_sports_international`.`orders_details`.`variant_id` at row 1 in /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php:81
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php(81): mysqli->query('\r\n        INSER...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/order/orderController.php(119): OrderDetail->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): OrderController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php on line 81
+[30-Jul-2026 12:09:40 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect integer value: '' for column `naimulho_ns_sports_international`.`orders_details`.`variant_id` at row 1 in /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php:81
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php(81): mysqli->query('\r\n        INSER...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/order/orderController.php(119): OrderDetail->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): OrderController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php on line 81
+[30-Jul-2026 12:10:00 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect integer value: '' for column `naimulho_ns_sports_international`.`orders_details`.`variant_id` at row 1 in /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php:81
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php(81): mysqli->query('\r\n        INSER...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/order/orderController.php(119): OrderDetail->create()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(73): OrderController->save(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/order/orderdetails.model.php on line 81
+[01-Aug-2026 09:12:24 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/header.php on line 10
+[03-Aug-2026 11:03:33 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'naimulho_ns_sports_international.company' doesn't exist in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php:62
+Stack trace:
+#0 /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php(62): mysqli->query('select * from c...')
+#1 /home/naimulho/ns.naimulhoque.xyz/controllers/company/CompanyController.php(10): Company::all()
+#2 /home/naimulho/ns.naimulhoque.xyz/route.php(80): CompanyController->index('', Array)
+#3 {main}
+  thrown in /home/naimulho/ns.naimulhoque.xyz/models/company/company.model.php on line 62

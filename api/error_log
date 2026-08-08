@@ -1,0 +1,108 @@
+[20-Jul-2026 09:21:35 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[20-Jul-2026 09:33:07 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[21-Jul-2026 09:02:28 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[23-Jul-2026 11:38:09 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect integer value: '' for column `naimulho_ns_sports_international`.`customers`.`inactive` at row 1 in /home/naimulho/public_html/models/customer/customer.model.php:83
+Stack trace:
+#0 /home/naimulho/public_html/models/customer/customer.model.php(83): mysqli->query('update customer...')
+#1 /home/naimulho/public_html/api/order/customer_api.php(47): Customer->update()
+#2 /home/naimulho/public_html/api/api.php(242): CustomerApi->update(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/customer/customer.model.php on line 83
+[23-Jul-2026 11:38:38 Asia/Dhaka] PHP Warning:  Undefined array key "mobile" in /home/naimulho/public_html/api/order/customer_api.php on line 25
+[23-Jul-2026 11:38:38 Asia/Dhaka] PHP Deprecated:  Creation of dynamic property Customer::$mobile is deprecated in /home/naimulho/public_html/api/order/customer_api.php on line 25
+[23-Jul-2026 11:38:38 Asia/Dhaka] PHP Warning:  Undefined array key "photo" in /home/naimulho/public_html/api/order/customer_api.php on line 28
+[23-Jul-2026 11:38:38 Asia/Dhaka] PHP Warning:  Undefined variable $ext in /home/naimulho/public_html/helpers/file_helper.php on line 28
+[23-Jul-2026 11:38:38 Asia/Dhaka] PHP Deprecated:  Creation of dynamic property Customer::$photo is deprecated in /home/naimulho/public_html/api/order/customer_api.php on line 28
+[23-Jul-2026 11:38:38 Asia/Dhaka] PHP Fatal error:  Uncaught Error: Call to undefined method Customer::save() in /home/naimulho/public_html/api/order/customer_api.php:30
+Stack trace:
+#0 /home/naimulho/public_html/api/api.php(242): CustomerApi->save(Array, Array)
+#1 {main}
+  thrown in /home/naimulho/public_html/api/order/customer_api.php on line 30
+[23-Jul-2026 11:39:34 Asia/Dhaka] PHP Warning:  Undefined array key "mobile" in /home/naimulho/public_html/api/order/customer_api.php on line 25
+[23-Jul-2026 11:39:34 Asia/Dhaka] PHP Deprecated:  Creation of dynamic property Customer::$mobile is deprecated in /home/naimulho/public_html/api/order/customer_api.php on line 25
+[23-Jul-2026 11:39:34 Asia/Dhaka] PHP Warning:  Undefined array key "photo" in /home/naimulho/public_html/api/order/customer_api.php on line 28
+[23-Jul-2026 11:39:34 Asia/Dhaka] PHP Warning:  Undefined variable $ext in /home/naimulho/public_html/helpers/file_helper.php on line 28
+[23-Jul-2026 11:39:34 Asia/Dhaka] PHP Deprecated:  Creation of dynamic property Customer::$photo is deprecated in /home/naimulho/public_html/api/order/customer_api.php on line 28
+[23-Jul-2026 11:39:34 Asia/Dhaka] PHP Fatal error:  Uncaught Error: Call to undefined method Customer::save() in /home/naimulho/public_html/api/order/customer_api.php:30
+Stack trace:
+#0 /home/naimulho/public_html/api/api.php(242): CustomerApi->save(Array, Array)
+#1 {main}
+  thrown in /home/naimulho/public_html/api/order/customer_api.php on line 30
+[23-Jul-2026 11:40:08 Asia/Dhaka] PHP Warning:  Undefined array key "mobile" in /home/naimulho/public_html/api/order/customer_api.php on line 25
+[23-Jul-2026 11:40:08 Asia/Dhaka] PHP Deprecated:  Creation of dynamic property Customer::$mobile is deprecated in /home/naimulho/public_html/api/order/customer_api.php on line 25
+[23-Jul-2026 11:40:08 Asia/Dhaka] PHP Warning:  Undefined array key "photo" in /home/naimulho/public_html/api/order/customer_api.php on line 28
+[23-Jul-2026 11:40:08 Asia/Dhaka] PHP Warning:  Undefined variable $ext in /home/naimulho/public_html/helpers/file_helper.php on line 28
+[23-Jul-2026 11:40:08 Asia/Dhaka] PHP Deprecated:  Creation of dynamic property Customer::$photo is deprecated in /home/naimulho/public_html/api/order/customer_api.php on line 28
+[23-Jul-2026 11:40:08 Asia/Dhaka] PHP Fatal error:  Uncaught Error: Call to undefined method Customer::save() in /home/naimulho/public_html/api/order/customer_api.php:30
+Stack trace:
+#0 /home/naimulho/public_html/api/api.php(242): CustomerApi->save(Array, Array)
+#1 {main}
+  thrown in /home/naimulho/public_html/api/order/customer_api.php on line 30
+[23-Jul-2026 11:42:05 Asia/Dhaka] PHP Warning:  Undefined array key "mobile" in /home/naimulho/public_html/api/order/customer_api.php on line 25
+[23-Jul-2026 11:42:05 Asia/Dhaka] PHP Deprecated:  Creation of dynamic property Customer::$mobile is deprecated in /home/naimulho/public_html/api/order/customer_api.php on line 25
+[23-Jul-2026 11:42:05 Asia/Dhaka] PHP Warning:  Undefined array key "photo" in /home/naimulho/public_html/api/order/customer_api.php on line 28
+[23-Jul-2026 11:42:05 Asia/Dhaka] PHP Warning:  Undefined variable $ext in /home/naimulho/public_html/helpers/file_helper.php on line 28
+[23-Jul-2026 11:42:05 Asia/Dhaka] PHP Deprecated:  Creation of dynamic property Customer::$photo is deprecated in /home/naimulho/public_html/api/order/customer_api.php on line 28
+[23-Jul-2026 11:42:05 Asia/Dhaka] PHP Fatal error:  Uncaught Error: Call to undefined method Customer::save() in /home/naimulho/public_html/api/order/customer_api.php:30
+Stack trace:
+#0 /home/naimulho/public_html/api/api.php(242): CustomerApi->save(Array, Array)
+#1 {main}
+  thrown in /home/naimulho/public_html/api/order/customer_api.php on line 30
+[23-Jul-2026 11:46:22 Asia/Dhaka] PHP Fatal error:  Uncaught mysqli_sql_exception: Incorrect integer value: '' for column `naimulho_ns_sports_international`.`customers`.`inactive` at row 1 in /home/naimulho/public_html/models/customer/customer.model.php:83
+Stack trace:
+#0 /home/naimulho/public_html/models/customer/customer.model.php(83): mysqli->query('update customer...')
+#1 /home/naimulho/public_html/api/order/customer_api.php(47): Customer->update()
+#2 /home/naimulho/public_html/api/api.php(242): CustomerApi->update(Array, Array)
+#3 {main}
+  thrown in /home/naimulho/public_html/models/customer/customer.model.php on line 83
+[25-Jul-2026 10:45:59 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[28-Jul-2026 12:50:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[28-Jul-2026 12:52:13 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[28-Jul-2026 12:52:18 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[28-Jul-2026 12:55:22 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[28-Jul-2026 20:47:10 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[28-Jul-2026 21:18:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[28-Jul-2026 21:30:37 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 09:14:24 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:49:44 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:25 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:32 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:39 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:39 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:41 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 11:55:41 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 20:44:40 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 21:40:21 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 22:01:49 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 22:43:10 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 22:43:21 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 22:56:00 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 22:56:02 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 22:56:13 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:50 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:50 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:51 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:51 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:51 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:51 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:51 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:51 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:52 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:52 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:02:52 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:10:16 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:17:05 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[29-Jul-2026 23:17:05 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/public_html/libraries/NumberToWord_library.php:1) in /home/naimulho/public_html/api/order/invoice_api.php on line 7
+[30-Jul-2026 09:34:13 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/api/order/invoice_api.php on line 7
+[30-Jul-2026 09:54:54 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/api/order/invoice_api.php on line 7
+[30-Jul-2026 10:14:01 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/api/order/invoice_api.php on line 7
+[30-Jul-2026 10:14:58 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/api/order/invoice_api.php on line 7
+[30-Jul-2026 10:17:09 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/api/order/invoice_api.php on line 7
+[30-Jul-2026 12:07:21 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/api/order/invoice_api.php on line 7
+[30-Jul-2026 12:08:34 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/api/order/invoice_api.php on line 7
+[30-Jul-2026 12:11:02 Asia/Dhaka] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/naimulho/ns.naimulhoque.xyz/libraries/NumberToWord_library.php:1) in /home/naimulho/ns.naimulhoque.xyz/api/order/invoice_api.php on line 7
